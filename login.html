@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>AI 研究所 — 客户专属速通教程</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231D4ED8'/%3E%3Cpath d='M9 22.5v-13A2.5 2.5 0 0 1 11.5 7H23v18H11.5a2.5 2.5 0 0 1 0-5H23' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-payload="./data/p_fast.bin">
+  <main class="gate-shell" id="gate-screen">
+    <section class="gate-card" aria-labelledby="gate-heading">
+      <div class="gate-brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </span>
+        <span>AI 研究所 · 客户专属教程</span>
+      </div>
+      <h1 class="gate-title" id="gate-heading">请输入访问口令解锁查看</h1>
+      <p class="gate-subtitle">本速通教程仅对本店下单客户开放，请输入访问口令解锁阅读。验证一次后，切换完整版或速通版无需重复输入。</p>
+      <form class="gate-form" id="gate-form" novalidate>
+        <label for="gate-input" class="sr-only">访问口令</label>
+        <input
+          class="gate-input"
+          id="gate-input"
+          type="text"
+          inputmode="text"
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder="请输入访问口令（不区分大小写）"
+          required
+        >
+        <button class="gate-submit" id="gate-submit" type="submit">解锁查看教程</button>
+      </form>
+      <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+      <div class="gate-help">
+        <p class="gate-help-text">如需获取访问口令、售后支持或业务合作，请联系淘宝店铺「AI 研究所」客服，或添加微信 <strong>xsycyw</strong>。</p>
+        <button type="button" class="copy-btn" data-copy="xsycyw">
+          <span class="copy-label">复制微信号：xsycyw</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-root" hidden></div>
+
+  <script src="./app.js" defer></script>
+  <script src="./gate.js" defer></script>
+</body>
+</html>
