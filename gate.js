@@ -195,7 +195,7 @@
         if (source === "query") {
           errEl.textContent = "链接中的口令已失效，请联系客服获取最新口令";
         } else if (source === "manual") {
-          errEl.textContent = "口令不正确，请核对后重试（如忘记口令请联系淘宝「AI 研究所」客服或微信 xsycyw）";
+          errEl.textContent = "口令不正确，请核对后重试（如忘记口令请联系淘宝「AI事务所」客服或微信 xsycyw）";
         }
       }
     } finally {
